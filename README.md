@@ -64,6 +64,12 @@ A plataforma utiliza as tecnologias mais recentes do ecossistema Flutter para en
    <img src="./assets/imagens/image-7.png" width="48%" />
  </div>
 
+ ## Link Projeto online
+
+<a href="https://stellakarolinanunes.github.io/NadoFit/" target="_blank"> <img src="./assets/imagens/deploy.png" width="900" alt="NadoFit 🤝"> </a>
+
+ <br>
+
  ##  Estrutura do Projeto
  
  ```bash
