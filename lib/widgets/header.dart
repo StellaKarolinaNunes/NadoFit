@@ -58,19 +58,35 @@ class Header extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               // Logo
-              RepaintBoundary(
-                child: Padding(
-                  padding: const EdgeInsets.only(right: 20),
-                  child: SvgPicture.asset(
-                    'assets/icon/logo.svg',
-                    height: isMobile ? 30 : 40,
+              MouseRegion(
+                cursor: SystemMouseCursors.click,
+                child: GestureDetector(
+                  onTap: () {
+                    if (activePage == 'HOME') return;
+                    Navigator.of(context).push(
+                      PageTransitions.createRoute(const HomePage()),
+                    );
+                  },
+                  child: RepaintBoundary(
+                    child: Padding(
+                      padding: const EdgeInsets.only(right: 20),
+                      child: SvgPicture.asset(
+                        'assets/icon/logo.svg',
+                        height: isMobile ? 30 : 40,
+                      ),
+                    ),
                   ),
                 ),
               ),
 
               // Navigation
               if (!isMobile)
-                _HeaderMenu(activePage: activePage)
+                Flexible(
+                  child: FittedBox(
+                    fit: BoxFit.scaleDown,
+                    child: _HeaderMenu(activePage: activePage),
+                  ),
+                )
               else
                 IconButton(
                   icon: const Icon(Icons.menu, color: AppColors.white, size: 30),
@@ -197,130 +213,194 @@ class AppDrawer extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Drawer(
-      backgroundColor: const Color(0xFF1B262C),
-      child: Column(
+      backgroundColor: const Color(0xFF0A1118),
+      child: Stack(
         children: [
-          DrawerHeader(
-            padding: EdgeInsets.zero,
-            decoration: const BoxDecoration(
-              gradient: LinearGradient(
-                colors: [Color(0xFF0F4C75), Color(0xFF3282B8)],
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
+          Positioned(
+            bottom: 0,
+            left: 0,
+            right: 0,
+            child: GestureDetector(
+              onTap: () {
+                if (activePage == 'HOME') {
+                  Navigator.pop(context);
+                } else {
+                  Navigator.pop(context);
+                  Navigator.push(context, PageTransitions.createRoute(const HomePage()));
+                }
+              },
+              child: Opacity(
+                opacity: 0.05,
+                child: SvgPicture.asset(
+                  'assets/icon/waves.svg',
+                  width: MediaQuery.of(context).size.width,
+                  fit: BoxFit.cover,
+                ),
               ),
             ),
-            child: Stack(
-              children: [
-                Positioned(
-                  right: -20,
-                  bottom: -20,
-                  child: Opacity(
-                    opacity: 0.1,
-                    child: SvgPicture.asset(
-                      'assets/icon/waves.svg',
-                      width: 200,
-                      colorFilter: const ColorFilter.mode(
-                        Colors.white,
-                        BlendMode.srcIn,
-                      ),
+          ),
+          
+          Column(
+            children: [
+              InkWell(
+                onTap: () {
+                  if (activePage == 'HOME') {
+                    Navigator.pop(context);
+                  } else {
+                    Navigator.pop(context);
+                    Navigator.push(context, PageTransitions.createRoute(const HomePage()));
+                  }
+                },
+                child: Container(
+                  height: 220,
+                  width: double.infinity,
+                  decoration: const BoxDecoration(
+                    gradient: AppColors.appGradient,
+                    borderRadius: BorderRadius.only(
+                      bottomLeft: Radius.circular(40),
                     ),
                   ),
-                ),
-                Center(
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
+                  child: Stack(
                     children: [
-                      Container(
-                        padding: const EdgeInsets.all(10),
-                        decoration: BoxDecoration(
-                          color: AppColors.white.withValues(alpha: 0.1),
-                          shape: BoxShape.circle,
-                        ),
-                        child: SvgPicture.asset(
-                          'assets/icon/logo.svg',
-                          height: 40,
+                      // Ondas decorativas no topo
+                      Positioned(
+                        top: -50,
+                        right: -50,
+                        child: Opacity(
+                          opacity: 0.1,
+                          child: Icon(Icons.waves, size: 250, color: Colors.white),
                         ),
                       ),
-                      const SizedBox(height: 10),
-                      Text(
-                        'NADOFIT',
-                        style: GoogleFonts.nunito(
-                          color: AppColors.white,
-                          fontSize: 20,
-                          fontWeight: FontWeight.w900,
-                          letterSpacing: 2,
+                      
+                      SafeArea(
+                        child: Center(
+                          child: Column(
+                            mainAxisAlignment: MainAxisAlignment.center,
+                            children: [
+                              Container(
+                                padding: const EdgeInsets.all(15),
+                                decoration: BoxDecoration(
+                                  color: Colors.white.withOpacity(0.1),
+                                  shape: BoxShape.circle,
+                                  border: Border.all(
+                                    color: Colors.white.withOpacity(0.2),
+                                    width: 2,
+                                  ),
+                                ),
+                                child: SvgPicture.asset(
+                                  'assets/icon/logo-icon.svg',
+                                  height: 50,
+                                ),
+                              ),
+                              const SizedBox(height: 15),
+                              Text(
+                                'NADOFIT',
+                                style: GoogleFonts.nunito(
+                                  color: Colors.white,
+                                  fontSize: 24,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 3,
+                                ),
+                              ),
+                              Text(
+                                'ESCOLA DE NATAÇÃO',
+                                style: GoogleFonts.nunito(
+                                  color: Colors.white.withOpacity(0.7),
+                                  fontSize: 10,
+                                  fontWeight: FontWeight.bold,
+                                  letterSpacing: 2,
+                                ),
+                              ),
+                            ],
+                          ),
                         ),
                       ),
                     ],
                   ),
                 ),
-              ],
-            ),
-          ),
-          Expanded(
-            child: ListView(
-              padding: const EdgeInsets.symmetric(vertical: 10),
-              children: [
-                _DrawerItem(
-                  title: 'HOME',
-                  icon: Icons.home_outlined,
-                  page: 'HOME',
-                  widgetPage: const HomePage(),
-                  activePage: activePage,
-                ),
-                _DrawerItem(
-                  title: 'SOBRE NÓS',
-                  icon: Icons.info_outline,
-                  page: 'ABOUT',
-                  widgetPage: const AboutPage(),
-                  activePage: activePage,
-                ),
-                _DrawerItem(
-                  title: 'NOSSOS PLANOS',
-                  icon: Icons.pool_outlined,
-                  page: 'PRODUTOS',
-                  widgetPage: const ProdutosPage(),
-                  activePage: activePage,
-                ),
-                _DrawerItem(
-                  title: 'BLOG SAÚDE',
-                  icon: Icons.article_outlined,
-                  page: 'BLOG',
-                  widgetPage: const BlogPage(),
-                  activePage: activePage,
-                ),
-                _DrawerItem(
-                  title: 'CONTATO',
-                  icon: Icons.mail_outline,
-                  page: 'CONTATO',
-                  widgetPage: const ContatoPage(),
-                  activePage: activePage,
-                ),
-                Padding(
-                  padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 20),
-                  child: Divider(color: AppColors.white.withValues(alpha: 0.12)),
-                ),
-                _DrawerItem(
-                  title: 'MATRICULE-SE',
-                  icon: Icons.assignment_turned_in_outlined,
-                  page: 'MATRICULE-SE',
-                  widgetPage: const MatriculePage(),
-                  activePage: activePage,
-                  isHighlight: true,
-                ),
-              ],
-            ),
-          ),
-          Padding(
-            padding: const EdgeInsets.all(20.0),
-            child: Text(
-              '© 2024 NADOFIT. Todos os direitos reservados.',
-              textAlign: TextAlign.center,
-              style: GoogleFonts.nunito(
-                color: AppColors.white.withValues(alpha: 0.38),
-                fontSize: 10,
               ),
-            ),
+              
+              const SizedBox(height: 20),
+              
+              // Itens de Menu
+              Expanded(
+                child: ListView(
+                  padding: const EdgeInsets.symmetric(horizontal: 15),
+                  children: [
+                    _DrawerItem(
+                      title: 'HOME PAGE',
+                      icon: Icons.home_rounded,
+                      page: 'HOME',
+                      widgetPage: const HomePage(),
+                      activePage: activePage,
+                    ),
+                    _DrawerItem(
+                      title: 'SOBRE NÓS',
+                      icon: Icons.waves_rounded,
+                      page: 'ABOUT',
+                      widgetPage: const AboutPage(),
+                      activePage: activePage,
+                    ),
+                    _DrawerItem(
+                      title: 'NOSSOS PLANOS',
+                      icon: Icons.pool_rounded,
+                      page: 'PRODUTOS',
+                      widgetPage: const ProdutosPage(),
+                      activePage: activePage,
+                    ),
+                    _DrawerItem(
+                      title: 'BLOG DA SAÚDE',
+                      icon: Icons.favorite_rounded,
+                      page: 'BLOG',
+                      widgetPage: const BlogPage(),
+                      activePage: activePage,
+                    ),
+                    _DrawerItem(
+                      title: 'CONTATO',
+                      icon: Icons.chat_bubble_rounded,
+                      page: 'CONTATO',
+                      widgetPage: const ContatoPage(),
+                      activePage: activePage,
+                    ),
+                    
+                    const Padding(
+                      padding: EdgeInsets.symmetric(vertical: 20),
+                      child: Divider(color: Colors.white10),
+                    ),
+                    
+                    _DrawerItem(
+                      title: 'MATRICULE-SE',
+                      icon: Icons.how_to_reg_rounded,
+                      page: 'MATRICULE-SE',
+                      widgetPage: const MatriculePage(),
+                      activePage: activePage,
+                      isHighlight: true,
+                    ),
+                  ],
+                ),
+              ),
+              
+              // Rodapé do Drawer
+              Padding(
+                padding: const EdgeInsets.all(30.0),
+                child: Column(
+                  children: [
+                    Icon(Icons.water_drop, color: AppColors.niceBlue.withOpacity(0.3), size: 20),
+                    const SizedBox(height: 10),
+                    Text(
+                      'NADOFIT © ${DateTime.now().year}\nMERGULHE NO SEU MELHOR',
+                      textAlign: TextAlign.center,
+                      style: GoogleFonts.nunito(
+                        color: Colors.white24,
+                        fontSize: 10,
+                        fontWeight: FontWeight.bold,
+                        letterSpacing: 1.5,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ],
           ),
         ],
       ),
@@ -350,33 +430,39 @@ class _DrawerItem extends StatelessWidget {
     final bool isActive = activePage == page;
 
     return Container(
-      margin: const EdgeInsets.symmetric(horizontal: 15, vertical: 5),
+      margin: const EdgeInsets.only(bottom: 10),
       decoration: BoxDecoration(
-        color: (isActive || (isHighlight && !isActive)) 
-          ? (isHighlight ? AppColors.niceBlue.withValues(alpha: 0.15) : AppColors.white.withValues(alpha: 0.05)) 
-          : Colors.transparent,
-        borderRadius: BorderRadius.circular(10),
-        border: isActive ? Border.all(color: AppColors.red.withValues(alpha: 0.5), width: 1) : null,
+        color: isActive 
+          ? AppColors.niceBlue.withOpacity(0.1) 
+          : (isHighlight ? AppColors.red.withOpacity(0.1) : Colors.transparent),
+        borderRadius: BorderRadius.circular(15),
+        border: Border.all(
+          color: isActive 
+            ? AppColors.niceBlue.withOpacity(0.3) 
+            : (isHighlight ? AppColors.red.withOpacity(0.3) : Colors.transparent),
+          width: 1,
+        ),
       ),
       child: ListTile(
+        contentPadding: const EdgeInsets.symmetric(horizontal: 20, vertical: 5),
         leading: Icon(
           icon,
-          color: isActive ? AppColors.red : (isHighlight ? AppColors.niceBlue : AppColors.white.withValues(alpha: 0.7)),
-          size: 22,
+          color: isActive ? AppColors.niceBlue : (isHighlight ? AppColors.red : Colors.white70),
+          size: 24,
         ),
         title: Text(
           title,
           style: GoogleFonts.nunito(
-            color: isActive ? AppColors.red : (isHighlight ? AppColors.niceBlue : AppColors.white),
+            color: isActive ? Colors.white : (isHighlight ? AppColors.red : Colors.white),
             fontWeight: (isActive || isHighlight) ? FontWeight.w900 : FontWeight.w600,
-            fontSize: 14,
-            letterSpacing: 1,
+            fontSize: 15,
+            letterSpacing: 1.2,
           ),
         ),
         trailing: Icon(
-          isActive ? Icons.check_circle_outline : Icons.chevron_right,
-          color: isActive ? AppColors.red : AppColors.white.withValues(alpha: 0.24),
-          size: 16,
+          isActive ? Icons.water : Icons.chevron_right,
+          color: isActive ? AppColors.niceBlue : Colors.white12,
+          size: 18,
         ),
         onTap: () {
           if (isActive) {

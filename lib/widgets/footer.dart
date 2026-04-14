@@ -27,7 +27,7 @@ class Footer extends StatelessWidget {
                 children: [
                   Expanded(
                     child: Text(
-                      'NADOFIT - Escola de natação - Todos os direitos reservados',
+                      'NADOFIT - Escola de natação - © ${DateTime.now().year} NADOFIT. Todos os direitos reservados.',
                       textAlign: isMobile ? TextAlign.center : TextAlign.start,
                       style: AppTheme.footerTextStyle(context).copyWith(
                         fontSize: isMobile ? 12 : 18,
