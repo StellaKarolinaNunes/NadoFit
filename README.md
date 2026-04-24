@@ -367,6 +367,7 @@ O **NADOFIT** é construído com o apoio de tecnologias e comunidades incríveis
 - **Ícones:** [Flutter SVG](https://pub.dev/packages/flutter_svg) & [Font Awesome](https://fontawesome.com/)
 - **Tipografia:** [Google Fonts](https://fonts.google.com/) (Alice & Nunito)
 - **Desenvolvimento:** [Stella Karolina](https://github.com/StellaKarolinaNunes)
+- **Design:*origamid* [](https://www.origamid.com/) 
 
  <br> 
 
