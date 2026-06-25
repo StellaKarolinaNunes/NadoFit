@@ -1,389 +1,316 @@
-   <h1 align="center">
-       NADOFIT
-    <br />
-    <br />
-    <a href="https://github.com/StellaKarolinaNunes/NadoFit">
-     <img src="assets/imagens/hero.png" alt="NADOFIT Banner" width="100%">
-    </a>
-  </h1>
+<div align="center">
+
+# NadoFit
+
+### Plataforma digital para uma escola de natação moderna
+
+<a href="https://github.com/StellaKarolinaNunes/NadoFit">
+  <img src="./assets/imagens/hero.png" alt="Banner do projeto NadoFit" width="100%">
+</a>
+
+<br>
+
+<img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
+
+<img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
+
+<img src="https://img.shields.io/badge/Web-Ready-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Web Ready">
+
+<img src="https://img.shields.io/badge/Status-Ativo-2EA44F?style=for-the-badge" alt="Status do projeto">
+
+<br><br>
+
+<p align="center">
+  <a href="https://stellakarolinanunes.github.io/NadoFit/">
+    <img src="https://img.shields.io/badge/▶%20Ver%20Demonstração%20Online-0EA5E9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Ver Demonstração Online">
+  </a>
+  <a href="https://github.com/StellaKarolinaNunes/NadoFit">
+    <img src="https://img.shields.io/badge/⌘%20Explorar%20Código--Fonte-181717?style=for-the-badge&logo=github&logoColor=white" alt="Código-Fonte">
+  </a>
+</p>
 
 </div>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter">
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart">
-  <img src="https://img.shields.io/badge/Web-Ready-blue?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Web">
-  <img src="https://img.shields.io/badge/Status-Ativo-green?style=for-the-badge" alt="Status">
-</p>
+---
 
-<br>
+## Sobre o projeto
+
+O **NadoFit** é uma plataforma web desenvolvida em **Flutter Web** para representar digitalmente uma escola de natação moderna.
+
+O projeto foi inspirado em conceitos visuais apresentados no curso **UI Design Avançado**, da Origamid. A proposta original foi reinterpretada para o universo da natação, criando uma experiência visual mais leve, organizada e voltada para saúde, desempenho e bem-estar.
+
+A aplicação foi desenvolvida por **Stella Karolina Nunes**, com foco em experiência do usuário, responsividade, organização de código e apresentação profissional.
+
+> Este projeto foi desenvolvido para fins educacionais e de portfólio, inspirado em conceitos apresentados no curso UI Design Avançado da Origamid.
 
 ---
 
-> **Sobre o Projeto**: O **NADOFIT** é uma evolução do projeto **Surfbot**, uma empresa fictícia apresentada no curso **"UI Design Avançado"** da **Origamid**. Este projeto foi desenvolvido para reforçar a teoria ministrada pelo professor e designer **André Rafael**, adaptando o conceito original de uma escola de surf para uma escola de natação de alta performance com foco em UX/UI premium.
+## Objetivo
 
+O NadoFit busca facilitar a jornada de pessoas interessadas em aulas de natação, permitindo que visitantes possam conhecer modalidades, visualizar planos, explorar conteúdos de saúde e iniciar uma matrícula de forma simples.
+
+A plataforma foi pensada para transmitir clareza, energia, confiança e organização, características importantes para uma escola esportiva moderna.
 
 ---
 
-##  Introdução
-O **NADOFIT** é mais que um site; é a interface digital de uma escola de natação moderna. Aplicada e desenvolvida por **Stella Karolina Nunes** em **Flutter Web**, o projeto combina uma estética "Clean and Premium" com funcionalidades robustas para gestão de alunos, apresentação de planos e engajamento através de conteúdos de saúde e bem-estar.
+## Funcionalidades
 
-<br>
+* **Matrícula Digital:** fluxo visual para novos alunos ou responsáveis iniciarem a matrícula.
+* **Blog de Saúde:** conteúdos sobre natação, bem-estar, qualidade de vida e atividades físicas.
+* **Planos e Modalidades:** apresentação organizada de opções para diferentes perfis de alunos.
+* **Design Responsivo:** interface adaptada para desktop, tablet e celular.
+* **Localização Integrada:** visualização da unidade por mapa.
+* **Contato via WhatsApp:** comunicação rápida com a escola.
+* **Animações Premium:** transições suaves para uma experiência mais moderna.
+* **Página Institucional:** informações sobre a escola, proposta e experiência oferecida.
+* **Interface Clean:** identidade visual inspirada em ambientes aquáticos, saúde e movimento.
 
-##  Por que NADOFIT?
-A natação é um dos esportes mais completos, mas a jornada para encontrar a aula ideal e realizar uma matrícula muitas vezes é burocrática. O NADOFIT resolve isso ao oferecer uma plataforma intuitiva onde pais e alunos podem explorar modalidades, ler artigos científicos sobre os benefícios do esporte e se matricular em menos de 2 minutos.
+---
 
-<br>
+## Tecnologias utilizadas
 
-##  A Solução
-A plataforma utiliza as tecnologias mais recentes do ecossistema Flutter para entregar uma aplicação web rápida, responsiva e visualmente impactante. Com um design focado em "Light Mode" permanente, o site transmite clareza, higiene e energia — elementos essenciais para o ambiente aquático.
+| Tecnologia      | Aplicação no projeto                |
+| --------------- | ----------------------------------- |
+| Flutter         | Desenvolvimento da aplicação web    |
+| Dart            | Linguagem principal                 |
+| Flutter Web     | Execução da aplicação no navegador  |
+| Flutter Animate | Animações e transições visuais      |
+| Flutter SVG     | Renderização de ícones vetoriais    |
+| Google Fonts    | Tipografias utilizadas na interface |
+| GitHub Pages    | Hospedagem da demonstração online   |
 
- <br>
+---
 
- ## Funcionalidades Principais
+## Destaques técnicos
 
-*   **Matrícula Inteligente** 
-*   **Blog de Saúde**:  
-*   **Gestão de Planos**: 
-*   **Design Responsivo**: 
-*   **Integração com Mapas**: 
-*   **Suporte via WhatsApp**: 
-*   **Animações Premium**: 
-<br>
- 
- ## imagens
+* Arquitetura organizada por páginas, widgets e serviços;
+* Componentes reutilizáveis para header, footer e botões;
+* Tema centralizado para padronização visual;
+* Suporte responsivo para diferentes resoluções;
+* Uso de SVGs e imagens otimizadas;
+* Separação entre interface, conteúdo e serviços;
+* Estrutura preparada para futuras integrações com backend;
+* Organização voltada para manutenção e expansão do projeto.
 
+---
 
- <div align="center">
-  <img width="48%" src="https://github.com/user-attachments/assets/ab7c4e39-2943-415c-985d-af9aaeadde93" />
-   <img src="./assets/imagens/image.png" width="48%" />
-   <img src="./assets/imagens/image-1.png" width="48%" />
-   <img src="./assets/imagens/image-2.png" width="48%" />
-   <img src="./assets/imagens/image-3.png" width="48%" />
-   <img src="./assets/imagens/image-4.png" width="48%" />
-   <img src="./assets/imagens/image-6.png" width="48%" />
-   <img src="./assets/imagens/image-7.png" width="48%" />
- </div>
+## Preview
 
- ## Link Projeto online
+<div align="center">
 
-<a href="https://stellakarolinanunes.github.io/NadoFit/" target="_blank"> <img src="./assets/imagens/deploy.png" width="900" alt="NadoFit 🤝"> </a>
+<img width="48%" src="https://github.com/user-attachments/assets/ab7c4e39-2943-415c-985d-af9aaeadde93" alt="Tela inicial do NadoFit">
 
- <br>
+<img width="48%" src="./assets/imagens/image.png" alt="Interface inicial do NadoFit">
 
- ##  Estrutura do Projeto
- 
- ```bash
-├── analysis_options.yaml
-├── assets
-│   ├── icon
-│   │   ├── agua-de-coco.svg
-│   │   ├── arrow-red.svg
-│   │   ├── arrow.svg
-│   │   ├── boia-salva-vidas.svg
-│   │   ├── chinelos.svg
-│   │   ├── hamburger-menu.svg
-│   │   ├── logo-icon.svg
+<img width="48%" src="./assets/imagens/image-1.png" alt="Seção de planos do NadoFit">
+
+<img width="48%" src="./assets/imagens/image-2.png" alt="Página institucional do NadoFit">
+
+<img width="48%" src="./assets/imagens/image-3.png" alt="Página de conteúdos do NadoFit">
+
+<img width="48%" src="./assets/imagens/image-4.png" alt="Página de matrícula do NadoFit">
+
+<img width="48%" src="./assets/imagens/image-6.png" alt="Versão responsiva do NadoFit">
+
+<img width="48%" src="./assets/imagens/image-7.png" alt="Rodapé e contato do NadoFit">
+
+</div>
+
+---
+
+## Estrutura do projeto
+
+```bash
+NadoFit/
+├── assets/
+│   ├── icon/
 │   │   ├── logo.svg
-│   │   ├── nadofit-planos.svg
-│   │   ├── surfbot-logo.svg
-│   │   └── waves.svg
-│   └── imagens
-│       ├── bg-intro.jpg
-│       ├── bg-intro.png
-│       ├── fundo.jpg
+│   │   ├── logo-icon.svg
+│   │   ├── waves.svg
+│   │   └── outros-icones.svg
+│   │
+│   └── imagens/
 │       ├── hero.png
-│       ├── image-1.png
-│       ├── image-2.png
-│       ├── image-3.png
-│       ├── image-4.png
-│       ├── image-5.png
-│       ├── image-6.png
-│       ├── image-7.png
-│       ├── image.png
-│       └── local.jpeg
-├── build
-│   ├── 07dde02958c6c3f720ba69942e639b42.cache.dill.track.dill
-│   ├── 4c5f7851368ab250e14d84cd6ae3e5ed
-│   │   ├── _composite.stamp
-│   │   ├── dart_build.d
-│   │   ├── dart_build_result.json
-│   │   ├── dart_build.stamp
-│   │   ├── gen_dart_plugin_registrant.stamp
-│   │   ├── gen_localizations.stamp
-│   │   └── outputs.json
-│   ├── flutter_assets
-│   │   ├── AssetManifest.bin
-│   │   ├── AssetManifest.bin.json
-│   │   ├── assets
-│   │   │   ├── icon
-│   │   │   │   ├── agua-de-coco.svg
-│   │   │   │   ├── arrow-red.svg
-│   │   │   │   ├── arrow.svg
-│   │   │   │   ├── boia-salva-vidas.svg
-│   │   │   │   ├── chinelos.svg
-│   │   │   │   ├── hamburger-menu.svg
-│   │   │   │   ├── logo-icon.svg
-│   │   │   │   ├── logo.svg
-│   │   │   │   ├── nadofit-planos.svg
-│   │   │   │   ├── surfbot-logo.svg
-│   │   │   │   └── waves.svg
-│   │   │   └── imagens
-│   │   │       ├── bg-intro.jpg
-│   │   │       ├── bg-intro.png
-│   │   │       ├── fundo.jpg
-│   │   │       ├── image.png
-│   │   │       └── local.jpeg
-│   │   ├── FontManifest.json
-│   │   ├── fonts
-│   │   │   └── MaterialIcons-Regular.otf
-│   │   ├── NOTICES
-│   │   ├── packages
-│   │   │   └── cupertino_icons
-│   │   │       └── assets
-│   │   │           └── CupertinoIcons.ttf
-│   │   └── shaders
-│   │       ├── ink_sparkle.frag
-│   │       └── stretch_effect.frag
-│   ├── native_assets
-│   │   └── web
-│   ├── native_hooks
-│   └── web
-│       ├── assets
-│       │   ├── AssetManifest.bin
-│       │   ├── AssetManifest.bin.json
-│       │   ├── assets
-│       │   │   ├── icon
-│       │   │   │   ├── agua-de-coco.svg
-│       │   │   │   ├── arrow-red.svg
-│       │   │   │   ├── arrow.svg
-│       │   │   │   ├── boia-salva-vidas.svg
-│       │   │   │   ├── chinelos.svg
-│       │   │   │   ├── hamburger-menu.svg
-│       │   │   │   ├── logo-icon.svg
-│       │   │   │   ├── logo.svg
-│       │   │   │   ├── nadofit-planos.svg
-│       │   │   │   ├── surfbot-logo.svg
-│       │   │   │   └── waves.svg
-│       │   │   └── imagens
-│       │   │       ├── bg-intro.jpg
-│       │   │       ├── bg-intro.png
-│       │   │       ├── fundo.jpg
-│       │   │       ├── hero.png
-│       │   │       ├── image.png
-│       │   │       └── local.jpeg
-│       │   ├── FontManifest.json
-│       │   ├── fonts
-│       │   │   └── MaterialIcons-Regular.otf
-│       │   ├── NOTICES
-│       │   ├── packages
-│       │   │   └── cupertino_icons
-│       │   │       └── assets
-│       │   │           └── CupertinoIcons.ttf
-│       │   └── shaders
-│       │       ├── ink_sparkle.frag
-│       │       └── stretch_effect.frag
-│       ├── canvaskit
-│       │   ├── canvaskit.js
-│       │   ├── canvaskit.js.symbols
-│       │   ├── canvaskit.wasm
-│       │   ├── chromium
-│       │   │   ├── canvaskit.js
-│       │   │   ├── canvaskit.js.symbols
-│       │   │   └── canvaskit.wasm
-│       │   ├── skwasm_heavy.js
-│       │   ├── skwasm_heavy.js.symbols
-│       │   ├── skwasm_heavy.wasm
-│       │   ├── skwasm.js
-│       │   ├── skwasm.js.symbols
-│       │   └── skwasm.wasm
-│       ├── favicon.png
-│       ├── flutter_bootstrap.js
-│       ├── flutter.js
-│       ├── flutter_service_worker.js
-│       ├── icons
-│       │   ├── Icon-192.png
-│       │   ├── Icon-512.png
-│       │   ├── Icon-maskable-192.png
-│       │   └── Icon-maskable-512.png
-│       ├── index.html
-│       ├── logo-icon.svg
-│       ├── main.dart.js
-│       ├── manifest.json
-│       └── version.json
-├── flutter_01.log
-├── image-1.png
-├── image-2.png
-├── image-3.png
-├── image-4.png
-├── image-5.png
-├── image-6.png
-├── image-7.png
-├── image.png
-├── lib
+│       ├── bg-intro.jpg
+│       ├── fundo.jpg
+│       ├── local.jpeg
+│       └── imagens-das-telas/
+│
+├── lib/
 │   ├── main.dart
-│   ├── pages
+│   ├── theme.dart
+│   │
+│   ├── pages/
+│   │   ├── home_page.dart
 │   │   ├── about_page.dart
 │   │   ├── blog_page.dart
 │   │   ├── contato_page.dart
-│   │   ├── home_page.dart
 │   │   ├── matricule_page.dart
 │   │   └── produtos_page.dart
-│   ├── services
+│   │
+│   ├── services/
 │   │   ├── blog_service.dart
 │   │   └── product_service.dart
-│   ├── theme.dart
-│   └── widgets
-│       ├── footer.dart
+│   │
+│   └── widgets/
 │       ├── header.dart
+│       ├── footer.dart
 │       ├── intro_section.dart
 │       ├── splash_screen.dart
 │       └── whatsapp_button.dart
-├── pubspec.lock
-├── pubspec.yaml
-├── README.md
-├── surfbot_flutter.iml
-├── test
+│
+├── test/
 │   └── widget_test.dart
-└── web
-    ├── favicon.png
-    ├── icons
-    │   ├── Icon-192.png
-    │   ├── Icon-512.png
-    │   ├── Icon-maskable-192.png
-    │   └── Icon-maskable-512.png
-    ├── index.html
-    ├── logo-icon.svg
-    └── manifest.json
+│
+├── web/
+│   ├── index.html
+│   ├── manifest.json
+│   └── icons/
+│
+├── pubspec.yaml
+├── analysis_options.yaml
+├── README.md
+└── LICENSE
 ```
 
-<br>
+> A pasta `build/` não aparece na estrutura porque ela é gerada automaticamente pelo Flutter e não deve ser versionada no Git.
 
- 
+---
 
-##  Instalação
+## Como executar o projeto
 
 ### Pré-requisitos
-- **Flutter SDK**: Versão 3.6.0 ou superior.
-- **Canal do Flutter**: Deve estar no canal stable.
-- **Navegador**: Google Chrome ou Microsoft Edge (necessários para rodar a versão Web).
-- **Editor de Código**: VS Code ou Android Studio com as extensões de Flutter e Dart instaladas.
-- **Git**: Instalado para clonar o repositório.
 
-<br>
+Antes de iniciar, é necessário ter instalado:
 
-###  Passo a Passo
+* Flutter SDK versão `3.6.0` ou superior;
+* Git;
+* Google Chrome ou Microsoft Edge;
+* VS Code ou Android Studio;
+* Extensões Flutter e Dart instaladas no editor.
 
-#### 1. Clone o repositório
+### 1. Clone o repositório
+
 ```bash
-git clone https://github.com/StellaKarolinaNunes/nadofit.git
+git clone https://github.com/StellaKarolinaNunes/NadoFit.git
 ```
 
-#### 2. Acesse na pasta
+### 2. Acesse a pasta do projeto
+
 ```bash
-cd nadofit
+cd NadoFit
 ```
 
-#### 3. Certifique que tem tudo
+### 3. Verifique a instalação do Flutter
+
 ```bash
 flutter doctor
 ```
 
-#### 4. Baixe as dependências
+### 4. Instale as dependências
+
 ```bash
 flutter pub get
 ```
 
-#### 5. Execute o projeto para Web
+### 5. Execute a aplicação no navegador
+
 ```bash
 flutter run -d chrome
 ```
-##  Roadmap
 
-### Fase 1: Interface e Padronização (Concluída)
-- Migração total para Light Mode (Clean Aesthetic).
-- Padronização de cores via AppColors e design system.
-- Responsividade para dispositivos móveis e desktop.
-- Implementação de animações premium com flutter_animate.
-- Refatoração do fluxo de matrícula visual.
+---
 
-### Fase 2: Integração e Backend (Em Desenvolvimento)
-- Persistência de Dados: Integração com Firebase Firestore para salvar pedidos de matrícula.
-- Notificações: Envio automático de e-mail de confirmação via Cloud Functions.
-- Blog Dinâmico: Consumo de API real (como Headless CMS) para artigos de saúde automática.
-- Otimização de Assets: Redução do tamanho das imagens e SVGs para carregamento ultra-rápido.
+## Roadmap
 
-### Fase 3: Portal do Aluno (Próximos Passos)
-- Área de Membros: Sistema de Login para alunos ativos consultarem horários.
-- Painel de Desempenho: Gráficos de evolução para alunos iniciantes e bebês.
-- Checkout Real: Integração com gateways de pagamento (Stripe/Mercado Pago) para matrículas.
-- Chat em Tempo Real: Chatbot de triagem para dúvidas frequentes.
- 
-<br>
+### Concluído
+
+* [x] Interface principal do site;
+* [x] Página inicial;
+* [x] Página institucional;
+* [x] Página de planos e modalidades;
+* [x] Página de matrícula;
+* [x] Área visual de blog;
+* [x] Botão de contato via WhatsApp;
+* [x] Layout responsivo;
+* [x] Componentes reutilizáveis;
+* [x] Publicação no GitHub Pages.
+
+### Em desenvolvimento
+
+* [ ] Persistência de dados de matrícula;
+* [ ] Integração com Firebase Firestore;
+* [ ] Envio automático de e-mail de confirmação;
+* [ ] Blog conectado a API ou Headless CMS;
+* [ ] Otimização de imagens e assets;
+* [ ] Melhorias de acessibilidade;
+* [ ] Melhorias de performance para carregamento web.
+
+### Próximos passos
+
+* [ ] Portal do aluno;
+* [ ] Sistema de login;
+* [ ] Painel de evolução do aluno;
+* [ ] Integração com pagamentos;
+* [ ] Chatbot para dúvidas frequentes;
+* [ ] Área administrativa para gestão de matrículas;
+* [ ] Dashboard para acompanhamento de alunos.
+
+---
 
 ## Contribuição
 
-Contribuições são o que tornam a comunidade de código aberto um lugar incrível para aprender, inspirar e criar. Qualquer contribuição que você fizer será **muito apreciada**.
+Contribuições são bem-vindas.
 
-Para saber como colaborar, por favor leia o nosso [Guia de Contribuição](CONTRIBUTING.md).
+```bash
+# Faça um fork do projeto
 
-### Resumo do Processo:
-1. Faça um Fork do projeto
-2. Crie sua Branch de Funcionalidade (`git checkout -b feature/NovaFuncionalidade`)
-3. Faça o Commit de suas alterações (`git commit -m 'Adiciona uma Nova Funcionalidade'`)
-4. Faça o Push para a Branch (`git push origin feature/NovaFuncionalidade`)
-5. Abra um Pull Request
+# Crie uma branch para sua funcionalidade
+git checkout -b feature/nova-funcionalidade
 
+# Faça suas alterações
+git add .
 
-<br>
+# Crie um commit descritivo
+git commit -m "feat: adiciona nova funcionalidade"
 
-###  Diretrizes
-
-- Código limpo e bem comentado
-- Mensagens de commit claras e objetivas
-- Teste todas as funcionalidades
-- Mantenha a documentação atualizada
-- Siga os padrões de código existentes
-
-<br>
-
-##  Licença
-
-Este projeto está licenciado sob a [Licença MIT](LICENSE).
-
-``` bash
-MIT License - você pode usar, modificar e distribuir livremente,
-mantendo a referência ao repositório original.
+# Envie sua branch
+git push origin feature/nova-funcionalidade
 ```
 
- <br>
+Depois, abra um Pull Request explicando as alterações realizadas.
+
+### Diretrizes
+
+* Mantenha o código organizado e legível;
+* Utilize nomes claros para variáveis, funções e componentes;
+* Teste as funcionalidades antes de enviar alterações;
+* Atualize a documentação quando necessário;
+* Siga a estrutura já utilizada no projeto;
+* Evite adicionar arquivos gerados automaticamente ao repositório.
+
+---
+
+## Licença
+
+Este projeto está licenciado sob a Licença MIT.
+
+```text
+MIT License
+
+Você pode usar, modificar e distribuir este projeto,
+desde que mantenha os créditos e a referência ao repositório original.
+```
+
+---
 
 ## Créditos
 
-O **NADOFIT** é construído com o apoio de tecnologias e comunidades incríveis:
-
-- **Framework:** [Flutter](https://flutter.dev/) & [Dart](https://dart.dev/)
-- **Estética & Conceito:** Baseado no curso **UI Design Avançado** da [Origamid](https://www.origamid.com/) criado por **André Rafael**.
-- **Animações:** [Flutter Animate](https://pub.dev/packages/flutter_animate)
-- **Ícones:** [Flutter SVG](https://pub.dev/packages/flutter_svg) & [Font Awesome](https://fontawesome.com/)
-- **Tipografia:** [Google Fonts](https://fonts.google.com/) (Alice & Nunito)
-- **Desenvolvimento:** [Stella Karolina](https://github.com/StellaKarolinaNunes)
-- **Design:*origamid* [](https://www.origamid.com/) 
-
- <br> 
-
- 
-### Desenvolvimento Principal
-
-<table>
-  <tr>
-    <td align="center">
-      <a href="https://github.com/StellaKarolinaNunes">
-        <img src="https://github.com/StellaKarolinaNunes.png" width="100px" alt="Stella Karolina"/>
-        <br />
-        <sub><b>Stella Karolina (Desenvolvedora)</b></sub>
-        <br />
-      </a>
-    </td>
-  </tr>
-</table>
+* **Desenvolvimento:** [Stella Karolina Nunes](https://github.com/StellaKarolinaNunes)
+* **Framework:** [Flutter](https://flutter.dev/)
+* **Linguagem:** [Dart](https://dart.dev/)
+* **Animações:** [Flutter Animate](https://pub.dev/packages/flutter_animate)
+* **Ícones SVG:** [Flutter SVG](https://pub.dev/packages/flutter_svg)
+* **Tipografia:** [Google Fonts](https://fonts.google.com/)
+* **Referência de Design:** [Origamid](https://www.origamid.com/)
+* **Curso de Referência:** UI Design Avançado, criado por André Rafael
