@@ -53,8 +53,9 @@ A plataforma utiliza as tecnologias mais recentes do ecossistema Flutter para en
  
  ## imagens
 
+
  <div align="center">
-   <img src="./assets/imagens/image-5.png" width="48%" />
+  <img width="48%" src="https://github.com/user-attachments/assets/ab7c4e39-2943-415c-985d-af9aaeadde93" />
    <img src="./assets/imagens/image.png" width="48%" />
    <img src="./assets/imagens/image-1.png" width="48%" />
    <img src="./assets/imagens/image-2.png" width="48%" />
